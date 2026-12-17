@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CSAdvanced-02/1.0.0": {
+        "runtime": {
+          "CSAdvanced-02.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CSAdvanced-02/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

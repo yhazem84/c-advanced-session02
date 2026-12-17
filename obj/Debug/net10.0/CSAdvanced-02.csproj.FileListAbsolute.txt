@@ -1,0 +1,17 @@
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.exe
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.deps.json
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.runtimeconfig.json
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.runtimeconfig.dev.json
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.dll
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\bin\Debug\net10.0\CSAdvanced-02.pdb
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.AssemblyInfoInputs.cache
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.AssemblyInfo.cs
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.csproj.CoreCompileInputs.cache
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.sourcelink.json
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.dll
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\refint\CSAdvanced-02.dll
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.pdb
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanced-02.genruntimeconfig.cache
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\ref\CSAdvanced-02.dll
+D:\C# Projects\Route-academy\C# Advanced\CSAdvanced-02\obj\Debug\net10.0\CSAdvanc.59647C51.Up2Date
